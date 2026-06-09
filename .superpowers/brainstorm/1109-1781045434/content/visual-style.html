@@ -1,0 +1,119 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Inter:wght@300;400;600&family=Jost:wght@300;400;500&display=swap');
+
+  .moodgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:10px; }
+  @media (max-width: 900px){ .moodgrid{ grid-template-columns:1fr; } }
+
+  .mood { border-radius:16px; overflow:hidden; cursor:pointer; border:2px solid transparent;
+          background:#fff; box-shadow:0 8px 30px rgba(0,0,0,.10); transition:transform .15s, box-shadow .15s, border-color .15s; }
+  .mood:hover { transform:translateY(-4px); box-shadow:0 16px 44px rgba(0,0,0,.16); }
+  .mood.selected { border-color:#C9415B; box-shadow:0 0 0 4px rgba(201,65,91,.18), 0 16px 44px rgba(0,0,0,.18); }
+
+  .prev { height:230px; position:relative; display:flex; flex-direction:column; justify-content:center; padding:26px; overflow:hidden; }
+
+  /* bottle silhouette */
+  .bottle { position:absolute; width:46px; height:150px; border-radius:14px 14px 16px 16px;
+            background:linear-gradient(160deg,#F4B7BE,#E06B83 55%,#B83456); box-shadow:inset -6px 0 10px rgba(0,0,0,.18), 0 6px 18px rgba(0,0,0,.25); }
+  .bottle::before { content:""; position:absolute; top:-34px; left:50%; transform:translateX(-50%);
+            width:15px; height:40px; background:linear-gradient(#E9C8C0,#D89A8E); border-radius:4px 4px 0 0; }
+  .bottle::after { content:""; position:absolute; top:-44px; left:50%; transform:translateX(-50%);
+            width:19px; height:14px; background:#C9A24B; border-radius:5px 5px 2px 2px; }
+
+  /* Direction A — Romantic blush */
+  .a-bg { background:radial-gradient(120% 90% at 30% 10%, #FBF1EE 0%, #F6DCDD 55%, #EEC3C6 100%); }
+  .a-bg .bottle { right:30px; bottom:-18px; transform:rotate(4deg); }
+  .a-title { font-family:'Playfair Display',serif; font-size:30px; line-height:1; color:#7E2238; font-weight:700; }
+  .a-sub { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:16px; color:#B05468; margin-top:8px; }
+  .a-btn { font-family:'Jost',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#fff; background:#7E2238; padding:8px 16px; border-radius:30px; display:inline-block; margin-top:14px; width:max-content; }
+
+  /* Direction B — Dark dramatic */
+  .b-bg { background:radial-gradient(90% 120% at 70% 30%, #44182A 0%, #25101A 55%, #160A11 100%); }
+  .b-bg .bottle { right:32px; bottom:-16px; box-shadow:inset -6px 0 10px rgba(0,0,0,.3), 0 0 38px rgba(224,107,131,.55); }
+  .b-title { font-family:'Cormorant Garamond',serif; font-size:34px; line-height:1; color:#F3E2C9; font-weight:600; letter-spacing:.5px; }
+  .b-gold { color:#D7B26B; }
+  .b-sub { font-family:'Jost',sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:#C99FA6; margin-top:10px; }
+  .b-btn { font-family:'Jost',sans-serif; font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:#160A11; background:#D7B26B; padding:8px 16px; border-radius:2px; display:inline-block; margin-top:14px; width:max-content; }
+
+  /* Direction C — Modern minimal */
+  .c-bg { background:#FAF8F4; }
+  .c-bg .bottle { right:34px; bottom:-20px; }
+  .c-line { width:34px; height:2px; background:#C9415B; margin-bottom:12px; }
+  .c-title { font-family:'Jost',sans-serif; font-weight:300; font-size:27px; line-height:1.05; color:#262220; }
+  .c-title b { font-weight:500; }
+  .c-sub { font-family:'Inter',sans-serif; font-weight:300; font-size:12px; letter-spacing:.3px; color:#8A817B; margin-top:8px; }
+  .c-btn { font-family:'Inter',sans-serif; font-size:11px; font-weight:600; letter-spacing:.5px; color:#262220; border:1px solid #262220; padding:8px 16px; border-radius:0; display:inline-block; margin-top:14px; width:max-content; }
+
+  .mbody { padding:18px 20px 20px; }
+  .mname { font-family:'Playfair Display',serif; font-size:19px; color:#2a2320; margin:0 0 4px; }
+  .mdesc { font-family:'Inter',sans-serif; font-size:13.5px; line-height:1.5; color:#6b6360; margin:0 0 14px; }
+  .swatches { display:flex; gap:7px; }
+  .sw { width:26px; height:26px; border-radius:50%; box-shadow:inset 0 0 0 1px rgba(0,0,0,.08); }
+</style>
+
+<h2>¿Qué dirección estética te late más?</h2>
+<p class="subtitle">Tres climas distintos para Pont de Reus. Mirá el mini-preview de cada uno (el "hero", la primera pantalla) y clickeá el que más te represente. Después lo refinamos.</p>
+
+<div class="moodgrid">
+
+  <div class="mood" data-choice="romantico" onclick="toggleSelect(this)">
+    <div class="prev a-bg">
+      <div class="a-title">Pont de Reus</div>
+      <div class="a-sub">Espumante Dulce Natural</div>
+      <span class="a-btn">Descubrir</span>
+      <div class="bottle"></div>
+    </div>
+    <div class="mbody">
+      <p class="mname">A · Romántico Editorial</p>
+      <p class="mdesc">Blush suave, mucho aire, serif elegante y dorado sutil. Femenino, cálido y premium — como una revista de lujo.</p>
+      <div class="swatches">
+        <span class="sw" style="background:#FBF1EE"></span>
+        <span class="sw" style="background:#EEC3C6"></span>
+        <span class="sw" style="background:#7E2238"></span>
+        <span class="sw" style="background:#C9A24B"></span>
+        <span class="sw" style="background:#FBF6F0"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mood" data-choice="dramatico" onclick="toggleSelect(this)">
+    <div class="prev b-bg">
+      <div class="b-title">Pont <span class="b-gold">de</span> Reus</div>
+      <div class="b-sub">Malbec · Espumante Dulce</div>
+      <span class="b-btn">Comprar ahora</span>
+      <div class="bottle"></div>
+    </div>
+    <div class="mbody">
+      <p class="mname">B · Oscuro Dramático</p>
+      <p class="mdesc">Borgoña profundo casi negro, la botella que "brilla", dorado foil. Exclusivo, nocturno, sensación de celebración top.</p>
+      <div class="swatches">
+        <span class="sw" style="background:#160A11"></span>
+        <span class="sw" style="background:#44182A"></span>
+        <span class="sw" style="background:#E06B83"></span>
+        <span class="sw" style="background:#D7B26B"></span>
+        <span class="sw" style="background:#F3E2C9"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="mood" data-choice="minimal" onclick="toggleSelect(this)">
+    <div class="prev c-bg">
+      <div class="c-line"></div>
+      <div class="c-title">Burbujas que <b>celebran</b></div>
+      <div class="c-sub">PONT DE REUS · ESPUMANTE DULCE NATURAL</div>
+      <span class="c-btn">Ver producto</span>
+      <div class="bottle"></div>
+    </div>
+    <div class="mbody">
+      <p class="mname">C · Moderno Minimal</p>
+      <p class="mdesc">Crema y mucho blanco, grilla limpia, mezcla de sans moderno + serif. Contemporáneo, prolijo, "menos es más".</p>
+      <div class="swatches">
+        <span class="sw" style="background:#FAF8F4"></span>
+        <span class="sw" style="background:#EFE7DE"></span>
+        <span class="sw" style="background:#E08A98"></span>
+        <span class="sw" style="background:#C9A24B"></span>
+        <span class="sw" style="background:#262220"></span>
+      </div>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,100 @@
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Cormorant+Garamond:ital@0;1&family=Jost:wght@300;400;500&family=Inter:wght@300;400;500&display=swap');
+
+  .map { display:flex; flex-direction:column; gap:14px; margin-top:6px; }
+  .band { display:grid; grid-template-columns:54px 1fr 150px; align-items:center; gap:18px;
+          border-radius:14px; padding:20px 22px; position:relative;
+          background:radial-gradient(120% 160% at 80% 10%, #3A1623 0%, #220E18 60%, #160A11 100%);
+          border:1px solid rgba(215,178,107,.20); box-shadow:0 10px 26px rgba(0,0,0,.25); }
+  .num { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:34px; color:#D7B26B; text-align:center; line-height:1; }
+  .bt { font-family:'Playfair Display',serif; font-weight:600; font-size:21px; color:#F6ECDC; margin:0 0 5px; }
+  .bd { font-family:'Inter',sans-serif; font-weight:300; font-size:13.5px; line-height:1.5; color:#C2A9A0; margin:0; max-width:520px; }
+  .tag { font-family:'Jost',sans-serif; font-size:10px; letter-spacing:1.5px; text-transform:uppercase; padding:4px 10px; border-radius:30px; display:inline-block; margin-top:9px; }
+  .core { background:rgba(215,178,107,.16); color:#E6C988; }
+  .opt  { background:rgba(232,154,171,.14); color:#E89AAB; }
+
+  /* mini visual hints */
+  .hint { height:62px; border-radius:8px; background:#1B0C14; border:1px solid rgba(215,178,107,.16); position:relative; overflow:hidden; }
+  .hbottle { position:absolute; width:14px; height:42px; border-radius:5px; background:linear-gradient(#EA8298,#9C2F4A); top:10px; left:50%; transform:translateX(-50%); }
+  .hbar { position:absolute; height:6px; border-radius:3px; background:rgba(215,178,107,.5); }
+  .hdot { position:absolute; width:16px; height:16px; border-radius:50%; background:rgba(232,154,171,.4); }
+  .hbtn { position:absolute; width:46px; height:13px; border-radius:30px; background:#D7B26B; bottom:10px; left:50%; transform:translateX(-50%); }
+  .hcard { position:absolute; width:22px; height:30px; border-radius:4px; background:rgba(232,154,171,.18); border:1px solid rgba(215,178,107,.3); top:16px; }
+</style>
+
+<h2>Estructura de la página — el recorrido del visitante</h2>
+<p class="subtitle">Mi propuesta, de arriba hacia abajo. <b>CORE</b> = esenciales · <b>OPCIONAL</b> = las podemos sumar o sacar. Decime cuáles dejamos.</p>
+
+<div class="map">
+
+  <div class="band">
+    <div class="num">1</div>
+    <div>
+      <p class="bt">Hero · Portada</p>
+      <p class="bd">Lo que ya diseñamos: titular, botella con glow y el botón "Comprar ahora". El primer golpe de vista.</p>
+      <span class="tag core">Core · ya hecho</span>
+    </div>
+    <div class="hint"><div class="hbottle"></div><div class="hbtn"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">2</div>
+    <div>
+      <p class="bt">Franja de valores</p>
+      <p class="bd">Tira fina con 3-4 íconos: "100% Natural · Dulce suave · Artesanal · Ideal para regalar". Genera confianza en un vistazo.</p>
+      <span class="tag opt">Opcional</span>
+    </div>
+    <div class="hint"><div class="hdot" style="top:23px;left:24px"></div><div class="hdot" style="top:23px;left:67px"></div><div class="hdot" style="top:23px;left:110px"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">3</div>
+    <div>
+      <p class="bt">El Vino · Producto</p>
+      <p class="bd">Botella grande + descripción + <b>notas de cata</b> (dulzor, aroma frutal, temperatura de servicio). El corazón "branding".</p>
+      <span class="tag core">Core</span>
+    </div>
+    <div class="hint"><div class="hbottle" style="left:30px"></div><div class="hbar" style="width:60px;top:18px;left:62px"></div><div class="hbar" style="width:44px;top:32px;left:62px"></div><div class="hbar" style="width:52px;top:46px;left:62px"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">4</div>
+    <div>
+      <p class="bt">Maridaje</p>
+      <p class="bd">Con qué disfrutarlo: postres, frutas, quesos, brunch. Cards elegantes con imágenes. Suma deseo y "estilo de vida".</p>
+      <span class="tag opt">Opcional</span>
+    </div>
+    <div class="hint"><div class="hcard" style="left:38px"></div><div class="hcard" style="left:66px"></div><div class="hcard" style="left:94px"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">5</div>
+    <div>
+      <p class="bt">Momentos · Galería</p>
+      <p class="bd">Imágenes de ambiente/celebración (brindis, mesas, festejos). Conecta el producto con la emoción del momento.</p>
+      <span class="tag opt">Opcional</span>
+    </div>
+    <div class="hint"><div class="hcard" style="width:34px;height:40px;top:11px;left:30px"></div><div class="hcard" style="width:34px;height:40px;top:11px;left:72px"></div><div class="hcard" style="width:34px;height:40px;top:11px;left:114px"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">6</div>
+    <div>
+      <p class="bt">Comprar · Precio</p>
+      <p class="bd">La parte que "vende": card del producto con <b>precio</b>, selector de cantidad y botón de compra. Clara y directa.</p>
+      <span class="tag core">Core</span>
+    </div>
+    <div class="hint"><div class="hcard" style="width:30px;height:38px;top:12px;left:40px"></div><div class="hbar" style="width:40px;top:18px;left:80px"></div><div class="hbtn" style="left:auto;right:14px;transform:none;bottom:14px"></div></div>
+  </div>
+
+  <div class="band">
+    <div class="num">7</div>
+    <div>
+      <p class="bt">Footer · Pie</p>
+      <p class="bd">Logo, contacto, redes, y un campo de newsletter ("Dejanos tu email y enterate de novedades"). Cierre prolijo.</p>
+      <span class="tag core">Core</span>
+    </div>
+    <div class="hint"><div class="hbar" style="width:50px;top:16px;left:20px"></div><div class="hbar" style="width:30px;top:30px;left:20px"></div><div class="hbar" style="width:70px;top:44px;left:20px;background:rgba(232,154,171,.4)"></div></div>
+  </div>
+
+</div>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pont de Reus · Malbec Espumante Dulce Natural</title>
+  <meta name="description" content="Pont de Reus — Malbec Espumante Dulce Natural. Un rosado dulce y natural, suave y radiante, para los momentos que merecen celebrarse." />
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ====================== NAV ====================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__brand" aria-label="Pont de Reus — inicio">
+        <img src="assets/logo.png" alt="Pont de Reus" class="nav__logo" />
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#vino">El Vino</a>
+        <a href="#maridaje">Maridaje</a>
+        <a href="#momentos">Momentos</a>
+        <a href="#comprar">Comprar</a>
+        <a href="#comprar" class="nav__cta">Comprar ahora</a>
+      </nav>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ====================== HERO ====================== -->
+  <section class="hero" id="inicio">
+    <div class="hero__bgword" aria-hidden="true">Rosé</div>
+    <div class="hero__grid">
+      <div class="hero__copy reveal">
+        <p class="eyebrow">Malbec · Espumante Dulce Natural</p>
+        <h1 class="hero__title">
+          Cada burbuja,<br />
+          un <em>brindis</em><br />
+          que se recuerda
+        </h1>
+        <p class="hero__lede">
+          Un rosado dulce y natural, suave al paladar y radiante en la copa.
+          Elaborado para los momentos que merecen celebrarse.
+        </p>
+        <div class="hero__ctas">
+          <a href="#comprar" class="btn btn--gold">Comprar ahora</a>
+          <a href="#vino" class="btn btn--ghost">Conocer el vino</a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="bubbles" id="bubbles" aria-hidden="true"></div>
+        <img src="assets/botella.png" alt="Botella de Pont de Reus Malbec Espumante Dulce Natural" class="hero__bottle" />
+      </div>
+    </div>
+
+    <a href="#vino" class="scrolldown" aria-label="Bajar">
+      <span class="scrolldown__line"></span>
+      <span class="scrolldown__txt">Descubrir</span>
+    </a>
+  </section>
+
+  <!-- ====================== VALORES ====================== -->
+  <section class="values">
+    <div class="values__inner">
+      <div class="value reveal">
+        <svg viewBox="0 0 24 24" class="value__ico"><path d="M12 2c2.5 3 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2.5-6 5-9z"/></svg>
+        <h3>100% Natural</h3>
+        <p>Sin conservantes ni aditivos artificiales</p>
+      </div>
+      <div class="value reveal">
+        <svg viewBox="0 0 24 24" class="value__ico"><path d="M5 12h14M12 5v14" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+        <h3>Dulzor Equilibrado</h3>
+        <p>Suave y frutal, nunca empalagoso</p>
+      </div>
+      <div class="value reveal">
+        <svg viewBox="0 0 24 24" class="value__ico"><path d="M12 3l2.5 5 5.5.8-4 3.9 1 5.5L12 21l-5-2.3 1-5.5-4-3.9 5.5-.8z"/></svg>
+        <h3>Método Artesanal</h3>
+        <p>Producción en pequeños lotes</p>
+      </div>
+      <div class="value reveal">
+        <svg viewBox="0 0 24 24" class="value__ico"><path d="M4 9h16v11H4zM4 9l2-4h12l2 4M12 5v15"/></svg>
+        <h3>Ideal para Regalar</h3>
+        <p>Una presentación que se luce</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== EL VINO ====================== -->
+  <section class="vino" id="vino">
+    <div class="vino__grid">
+      <div class="vino__media reveal">
+        <div class="vino__frame">
+          <img src="assets/img/vino-copa.jpg" alt="Copa de espumante rosado con uvas" />
+        </div>
+        <span class="vino__badge">Rosé · 750 ml</span>
+      </div>
+
+      <div class="vino__copy reveal">
+        <p class="eyebrow eyebrow--gold">El Vino</p>
+        <h2 class="section-title">Un Malbec<br />hecho <em>burbuja</em></h2>
+        <p class="lead">
+          Pont de Reus nace de uvas Malbec seleccionadas, vinificadas en rosado para
+          lograr un espumante dulce natural de color rosa salmón, con aromas a frutos
+          rojos frescos y una efervescencia delicada.
+        </p>
+        <p class="lead">
+          Dulce sin ser empalagoso: el equilibrio justo entre fruta, azúcar y burbuja.
+          Pensado para acompañar postres, brindis y sobremesas que se estiran.
+        </p>
+
+        <!-- Notas de cata -->
+        <div class="cata">
+          <h3 class="cata__title">Notas de cata</h3>
+          <div class="cata__bars">
+            <div class="cata__row"><span>Dulzor</span><div class="meter"><i style="--v:78%"></i></div></div>
+            <div class="cata__row"><span>Acidez</span><div class="meter"><i style="--v:42%"></i></div></div>
+            <div class="cata__row"><span>Efervescencia</span><div class="meter"><i style="--v:64%"></i></div></div>
+            <div class="cata__row"><span>Cuerpo</span><div class="meter"><i style="--v:50%"></i></div></div>
+            <div class="cata__row"><span>Aroma frutal</span><div class="meter"><i style="--v:72%"></i></div></div>
+          </div>
+        </div>
+
+        <ul class="specs">
+          <li><span>Variedad</span><strong>Malbec</strong></li>
+          <li><span>Estilo</span><strong>Dulce Natural</strong></li>
+          <li><span>Servir a</span><strong>6 – 8 °C</strong></li>
+          <li><span>Copa</span><strong>Flauta / Tulipa</strong></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== MARIDAJE ====================== -->
+  <section class="maridaje" id="maridaje">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--gold">Maridaje</p>
+      <h2 class="section-title">Con qué <em>disfrutarlo</em></h2>
+      <p class="section-sub">Su dulzor frutal lo vuelve un compañero versátil. Algunas ideas para empezar.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/img/maridaje-postres.jpg" alt="Bombones y chocolate" /></div>
+        <div class="card__body">
+          <h3>Postres &amp; Chocolate</h3>
+          <p>Realza el cacao y los postres cremosos sin pelearse con el dulzor.</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/img/maridaje-quesos.jpg" alt="Quesos" /></div>
+        <div class="card__body">
+          <h3>Quesos Suaves</h3>
+          <p>Contrasta lindo con quesos frescos, cremosos y de masa blanda.</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/img/maridaje-frutas.jpg" alt="Frutas frescas" /></div>
+        <div class="card__body">
+          <h3>Frutas Frescas</h3>
+          <p>Frutillas, duraznos y frutos rojos: espejo perfecto de sus aromas.</p>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card__img"><img src="assets/img/maridaje-reposteria.jpg" alt="Repostería casera" /></div>
+        <div class="card__body">
+          <h3>Repostería</h3>
+          <p>Tartas, masas y la merienda de los domingos en familia.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ====================== MOMENTOS ====================== -->
+  <section class="momentos" id="momentos">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow--gold">Momentos</p>
+      <h2 class="section-title">Hecho para <em>celebrar</em></h2>
+    </div>
+
+    <div class="gallery">
+      <figure class="g g--tall reveal"><img src="assets/img/momento-atardecer.jpg" alt="Dos copas al atardecer" /></figure>
+      <figure class="g reveal"><img src="assets/img/momento-brindis.jpg" alt="Brindis entre amigos" /></figure>
+      <figure class="g g--quote reveal">
+        <blockquote>
+          “No hay festejo chico cuando hay burbujas.”
+        </blockquote>
+      </figure>
+      <figure class="g reveal"><img src="assets/img/momento-cena.jpg" alt="Cena elegante" /></figure>
+      <figure class="g g--wide reveal"><img src="assets/img/momento-ambiente.jpg" alt="Ambiente cálido de celebración" /></figure>
+    </div>
+  </section>
+
+  <!-- ====================== COMPRAR ====================== -->
+  <section class="comprar" id="comprar">
+    <div class="comprar__inner">
+      <div class="comprar__media reveal">
+        <div class="glow glow--sm" aria-hidden="true"></div>
+        <img src="assets/botella.png" alt="Botella Pont de Reus" class="comprar__bottle" />
+      </div>
+
+      <div class="comprar__card reveal">
+        <p class="eyebrow eyebrow--gold">Llevátelo</p>
+        <h2 class="section-title">Pont de Reus<br /><em>Malbec</em> Espumante Dulce</h2>
+        <p class="comprar__desc">Botella de 750 ml · Rosado dulce natural · Listo para regalar o brindar.</p>
+
+        <div class="price">
+          <span class="price__cur">$</span>
+          <span class="price__num" id="priceNum">12.900</span>
+          <span class="price__unit">/ botella</span>
+        </div>
+
+        <div class="buy">
+          <div class="qty" role="group" aria-label="Cantidad">
+            <button type="button" class="qty__btn" id="qtyMinus" aria-label="Quitar uno">−</button>
+            <span class="qty__val" id="qtyVal">1</span>
+            <button type="button" class="qty__btn" id="qtyPlus" aria-label="Agregar uno">+</button>
+          </div>
+          <a href="#" class="btn btn--gold btn--lg" id="buyBtn">
+            Comprar por WhatsApp · <span id="totalTxt">$12.900</span>
+          </a>
+        </div>
+
+        <p class="comprar__note">Coordinás pago y envío por WhatsApp · Despacho en 24–48 h</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer" id="contacto">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Pont de Reus" class="footer__logo" />
+        <p class="footer__tag">Malbec Espumante Dulce Natural.<br />Burbujas para los momentos que importan.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <a href="#vino">El Vino</a>
+        <a href="#maridaje">Maridaje</a>
+        <a href="#momentos">Momentos</a>
+        <a href="#comprar">Comprar</a>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <a href="#" id="waFooter">WhatsApp</a>
+        <a href="mailto:hola@pontdereus.com">hola@pontdereus.com</a>
+        <a href="#">Instagram</a>
+      </div>
+
+      <div class="footer__news">
+        <h4>Novedades</h4>
+        <p>Dejanos tu email y enterate de lanzamientos y promos.</p>
+        <form class="news" id="newsForm">
+          <input type="email" placeholder="tu@email.com" aria-label="Email" required />
+          <button type="submit" aria-label="Suscribirse">→</button>
+        </form>
+        <p class="news__msg" id="newsMsg" hidden>¡Gracias! Te vamos a escribir. ✨</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Pont de Reus · Beber con moderación.</span>
+      <span>Diseñado con <span class="heart">♥</span> para celebrar</span>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
